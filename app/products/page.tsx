@@ -30,7 +30,7 @@ const categories: Category[] = [
     subtitle: "Industrial Bolting Solutions",
     description:
       "A wide range of industrial bolts for engineering, fabrication, machinery, structural and general fastening applications.",
-    image: "/images/product-bolts.jpg",
+    image: "/images/bolts.jpg",
     products: [
       {
         name: "Hexagon Head Bolts",
@@ -121,7 +121,7 @@ const categories: Category[] = [
     subtitle: "Precision Nutting Solutions",
     description:
       "Industrial nuts for secure, dependable and application-specific fastening assemblies.",
-    image: "/images/product-nuts.jpg",
+    image: "/images/nuts.jpg",
     products: [
       {
         name: "Hex Nuts",
@@ -196,7 +196,7 @@ const categories: Category[] = [
     subtitle: "Engineering Screw Solutions",
     description:
       "Versatile industrial screws for engineering, fabrication, machinery and specialized fastening applications.",
-    image: "/images/product-screws.jpg",
+    image: "/images/screws.jpg",
     products: [
       {
         name: "Socket Head Cap Screws",
@@ -263,7 +263,7 @@ const categories: Category[] = [
     subtitle: "Load Distribution & Locking",
     description:
       "Washers for load distribution, surface protection and locking requirements across industrial fastening assemblies.",
-    image: "/images/product-washers.jpg",
+    image: "/images/washers-rings.jpg",
     products: [
       {
         name: "Plain Washers",
@@ -326,11 +326,11 @@ const categories: Category[] = [
   {
     id: "studs",
     number: "05",
-    title: "Studs & Threaded Rods",
+    title: "Threaded Rods & Studbolts",
     subtitle: "Threaded Connection Systems",
     description:
       "Threaded rods, stud bolts and related threaded fastening components for structural, mechanical and fabrication requirements.",
-    image: "/images/product-threaded-rods.jpg",
+    image: "/images/threaded-rods-studbolts.jpg",
     products: [
       {
         name: "Fully Threaded Rods",
@@ -440,6 +440,54 @@ const categories: Category[] = [
         applications: ["OEM", "Industrial Manufacturing", "Special Projects"],
       },
     ],
+  },
+  {
+    id: "sockets-set-screws", number: "07", title: "Sockets and Set Screws",
+    subtitle: "Socket & Set Screw Solutions",
+    description: "Socket screws and set screws for machinery, mechanical assemblies and industrial fastening requirements.",
+    image: "/images/sockets-set-screws.jpg", products: [],
+  },
+  {
+    id: "cast-in-fixings", number: "08", title: "Cast-in Fixings",
+    subtitle: "Cast-in Fixing Solutions",
+    description: "Cast-in fixing components for construction, structural and project-specific fastening requirements.",
+    image: "/images/cast-in-fixings.jpg", products: [],
+  },
+  {
+    id: "anchoring-products", number: "09", title: "Anchoring Products",
+    subtitle: "Anchoring & Installation Solutions",
+    description: "Anchoring products for installation, construction and industrial fixing applications.",
+    image: "/images/anchoring-products.jpg", products: [],
+  },
+  {
+    id: "pins-keys", number: "10", title: "Pins and Keys",
+    subtitle: "Mechanical Pins & Keys",
+    description: "Pins and keys for positioning, alignment, retention and mechanical assembly requirements.",
+    image: "/images/pins-keys.jpg", products: [],
+  },
+  {
+    id: "riveting", number: "11", title: "Riveting",
+    subtitle: "Riveting Components",
+    description: "Riveting components for joining and fastening requirements across fabrication and engineering applications.",
+    image: "/images/riveting.jpg", products: [],
+  },
+  {
+    id: "thread-repair-inserts", number: "12", title: "Thread Repair and Inserts",
+    subtitle: "Thread Repair Solutions",
+    description: "Thread repair inserts and related components for repairing or reinforcing threaded connections.",
+    image: "/images/thread-repair-inserts.jpg", products: [],
+  },
+  {
+    id: "hook-eye-products", number: "13", title: "Hook and Eye Products",
+    subtitle: "Hook & Eye Components",
+    description: "Hook and eye products for suitable fastening, attachment and connection requirements.",
+    image: "/images/hook-eye-products.jpg", products: [],
+  },
+  {
+    id: "engineering-parts-machine", number: "14", title: "Engineering Parts and Machine",
+    subtitle: "Engineering & Machine Components",
+    description: "Engineering parts and machine components for specification-led industrial and mechanical requirements.",
+    image: "/images/engineering-parts-machine.jpg", products: [],
   },
 ];
 
