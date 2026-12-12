@@ -910,13 +910,42 @@ ${form.requirement}`;
 
           .shabda-top-inner {
             grid-template-columns: 1fr auto;
-            gap: 12px;
-            padding: 12px 0;
+            gap: 7px 10px;
+            padding: 8px 0 10px;
+            min-height: 0;
           }
 
-          .shabda-logo img { width: 155px; max-height: 52px; }
-          .shabda-search { grid-column: 1 / -1; grid-row: 2; max-width: none; height: 43px; }
-          .shabda-search button { width: 48px; }
+          .shabda-logo {
+            display: flex;
+            align-items: center;
+            min-height: 36px;
+          }
+
+          .shabda-logo img {
+            width: 138px;
+            max-height: 38px;
+          }
+
+          .shabda-search {
+            grid-column: 1 / -1;
+            grid-row: 2;
+            max-width: none;
+            height: 36px;
+            min-height: 36px;
+            margin: 0;
+          }
+
+          .shabda-search input {
+            height: 36px;
+            padding: 0 12px;
+            font-size: 13px;
+          }
+
+          .shabda-search button {
+            width: 42px;
+            height: 36px;
+            font-size: 19px;
+          }
           .shabda-top-contact { display: none; }
 
           .shabda-nav-inner { min-height: 52px; align-items: center; }
@@ -1032,7 +1061,7 @@ ${form.requirement}`;
             <span className="symbol">✉</span>
             <div>
               <strong>Email Us:</strong>
-              <span><a href="mailto:info@shabdaengineering.in">info@shabdaengineering.in</a></span>
+              <span><a href="mailto:shabdaengg1001@gmail.com">shabdaengg1001@gmail.com</a></span>
             </div>
           </div>
 
@@ -1061,8 +1090,6 @@ ${form.requirement}`;
             <a href="#home">HOME</a>
             <a href="#about">ABOUT US</a>
             <a href="/products">ALL PRODUCTS</a>
-            <a href="#solutions">SOLUTIONS</a>
-            <a href="#industries">INDUSTRIES</a>
             <a href="#contact">CONTACT</a>
           </nav>
 
@@ -1075,8 +1102,6 @@ ${form.requirement}`;
             <a href="#home" onClick={() => setMenuOpen(false)}>Home</a>
             <a href="#about" onClick={() => setMenuOpen(false)}>About Us</a>
             <a href="/products" onClick={() => setMenuOpen(false)}>All Products</a>
-            <a href="#solutions" onClick={() => setMenuOpen(false)}>Solutions</a>
-            <a href="#industries" onClick={() => setMenuOpen(false)}>Industries</a>
             <a href="#faq" onClick={() => setMenuOpen(false)}>FAQs</a>
             <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
           </nav>
@@ -1132,7 +1157,7 @@ ${form.requirement}`;
       {/* INTRODUCTION */}
       <section className="shabda-intro">
         <div className="shabda-wrap">
-          <h2>Industrial Fasteners & Engineering Components for Business Requirements</h2>
+          <h2>Expertise in CNC VMC and Tool Room Machined Parts</h2>
           <p>
             Welcome to Shabda Engineering. We are a Faridabad-based manufacturer
             and supplier of fasteners and machined components, working with
@@ -1383,7 +1408,7 @@ ${form.requirement}`;
 
             <div className="shabda-contact-detail">
               <span>EMAIL US</span>
-              <a href="mailto:info@shabdaengineering.in">info@shabdaengineering.in</a>
+              <a href="mailto:shabdaengg1001@gmail.com">shabdaengg1001@gmail.com</a>
             </div>
 
             <div className="shabda-contact-detail">
@@ -1478,7 +1503,7 @@ ${form.requirement}`;
             <div className="shabda-footer-links">
               <a href="tel:+919643276764">+91 96432 76764</a>
               <a href="tel:+919654165174">+91 96541 65174</a>
-              <a href="mailto:info@shabdaengineering.in">info@shabdaengineering.in</a>
+              <a href="mailto:shabdaengg1001@gmail.com">shabdaengg1001@gmail.com</a>
               <a href={`https://wa.me/${phone}`} target="_blank" rel="noopener noreferrer">WhatsApp Us ↗</a>
               <span>Faridabad, Haryana, India</span>
             </div>

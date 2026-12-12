@@ -45,8 +45,8 @@ export default function SiteFooter() {
             +91 965 416 5174
           </a>
 
-          <a href="mailto:info@shabdaengineering.in">
-            info@shabdaengineering.in
+          <a href="mailto:shabdaengg1001@gmail.com">
+            shabdaengg1001@gmail.com
           </a>
 
           <a
